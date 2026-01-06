@@ -1,0 +1,45 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Contenedor */
+.bandera {
+  position: relative;
+  width: 350px;
+  height: 210px;
+}
+
+/* Franjas */
+.bandera-1,
+.bandera-2,
+.bandera-3 {
+  width: 100%;
+  height: 33.33%;
+}
+
+.bandera-1 {
+  background: #00778B;
+}
+
+.bandera-2 {
+  background: #FFC72C;
+}
+
+.bandera-3 {
+  background: #00778B;
+}
+
+/* Triángulo negro */
+.triangle {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-top: 105px solid transparent;
+  border-bottom: 105px solid transparent;
+  border-left: 140px solid black;
+}
